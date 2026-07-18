@@ -1,0 +1,80 @@
+﻿p.Heading1_B {
+              font-family:Lucida Bright;
+              font-size:18pt;
+              font-weight:bold;
+              x-next-class:Body_B;
+              x-next-type:p;
+}
+p.Heading2_B {
+              font-size:14pt;
+              font-weight:bold;
+              font-family:Lucida Bright;
+              x-next-class:Body_B;
+              x-next-type:p;
+}
+p.Body_B {
+          font-family:Lucida Bright;
+          font-size:11pt;
+          x-next-class:Body_B;
+          x-next-type:p;
+}
+p.BodyItalic_B {
+                font-family:Lucida Bright;
+                font-size:11pt;
+                font-style:italic;
+                x-next-class:Body_B;
+                x-next-type:p;
+}
+p.BodyBold_B {
+              font-family:Lucida Bright;
+              font-size:11pt;
+              font-weight:bold;
+              x-next-class:Body_B;
+              x-next-type:p;
+}
+p.Heading3_B {
+              font-family:Lucida Bright;
+              font-weight:bold;
+              x-next-class:Body_B;
+              x-next-type:p;
+}
+rh-list.Style1 {
+                x-lvl-1-format:<x>&c;
+                x-lvl-2-type:lower-alpha;
+                x-lvl-2-format:<x>&c;
+                x-lvl-2-margin:20px;
+                x-lvl-3-type:lower-roman;
+                x-lvl-3-format:<x>&c;
+                x-lvl-3-margin:40px;
+                x-lvl-4-type:decimal;
+                x-lvl-4-format:&o<x>&c;
+                x-lvl-4-margin:60px;
+                x-lvl-5-format:&o<x>&c;
+                x-lvl-5-margin:80px;
+                x-lvl-6-type:lower-roman;
+                x-lvl-6-format:&o<x>&c;
+                x-lvl-6-margin:100px;
+                x-lvl-8-type:lower-alpha;
+                x-lvl-8-margin:140px;
+                x-lvl-7-format:<x>.;
+                x-lvl-7-margin:120px;
+                x-level-count:9;
+                x-lvl-9-type:lower-roman;
+                x-lvl-9-margin:160px;
+}
+li.Style2 {
+           font-family:Lucida Bright;
+           font-size:11pt;
+           list-style:disc;
+}
+p.Style3 {
+          font-family:Lucida Bright;
+          font-weight:bold;
+          text-align:center;
+          font-size:30pt;
+}
+li.numbering_B {
+                font-family:Lucida Bright;
+                font-size:11pt;
+                list-style:decimal;
+}
